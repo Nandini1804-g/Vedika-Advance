@@ -1,0 +1,21 @@
+# --- Core Server ---
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# --- AI & LangChain ---
+langchain
+langchain-openai
+openai
+langchain_community
+
+# --- Vector Store ---
+faiss-cpu
+
+# --- Web Scraping & Parsing ---
+beautifulsoup4
+requests
+lxml         # for better HTML parsing
+PyPDF2       # for reading PDF text
+urllib3      # for retry/backoff logic
